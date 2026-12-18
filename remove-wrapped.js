@@ -1,12 +1,12 @@
 
 
 (() => {
-  // Discord loads a few webpack runtimes grab all of them
+
   const runtimes = [];
   webpackChunkdiscord_app.push([[Symbol()], {}, (r) => runtimes.push(r)]);
   webpackChunkdiscord_app.pop();
 
-  // the store that decides which experiment variant you get
+
   let store;
   for (const req of runtimes) {
     for (const id in req.m) {
