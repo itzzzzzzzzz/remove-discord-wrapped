@@ -1,8 +1,7 @@
-// Turns off Discord Checkpoint ("Wrapped") and brings your activity back in the profile popout.
-// Paste into the Discord console (Ctrl+Shift+I -> Console) and press Enter.
+
 
 (() => {
-  // Discord loads a few webpack runtimes, grab all of them
+  // Discord loads a few webpack runtimes grab all of them
   const runtimes = [];
   webpackChunkdiscord_app.push([[Symbol()], {}, (r) => runtimes.push(r)]);
   webpackChunkdiscord_app.pop();
